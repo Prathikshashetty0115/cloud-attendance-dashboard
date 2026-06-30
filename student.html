@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Add Student</h2>
+
+<form action="/add_student" method="POST">
+
+<input
+type="text"
+name="name"
+placeholder="Enter Student Name"
+required>
+
+<button type="submit">
+Add Student
+</button>
+
+</form>
+
+<h3>Student List</h3>
+
+<ul>
+
+{% for student in students %}
+<li>{{student[1]}}</li>
+{% endfor %}
+
+</ul>
+
+</div>
+
+</body>
+</html>

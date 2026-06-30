@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Mark Attendance</h2>
+
+<form action="/submit_attendance" method="POST">
+
+{% for student in students %}
+
+<p>{{student[1]}}</p>
+
+<select name="{{student[1]}}">
+<option value="Present">Present</option>
+<option value="Absent">Absent</option>
+</select>
+
+{% endfor %}
+
+<br><br>
+
+<button type="submit">
+Submit Attendance
+</button>
+
+</form>
+
+<h2>Attendance Records</h2>
+
+<ul>
+
+{% for record in attendance %}
+
+<li>
+{{record[0]}} : {{record[1]}} | {{record[2]}}
+</li>
+
+{% endfor %}
+
+</ul>
+
+</body>
+</html>

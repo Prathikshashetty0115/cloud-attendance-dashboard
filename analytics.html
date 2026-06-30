@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h2>Attendance Analytics</h2>
+
+<canvas id="myChart"></canvas>
+
+<script>
+
+new Chart(
+document.getElementById("myChart"),
+{
+type:'pie',
+
+data:{
+labels:['Present','Absent'],
+
+datasets:[{
+data:[
+{{present}},
+{{absent}}
+]
+}]
+}
+}
+)
+
+</script>
+
+</body>
+</html>
